@@ -4,6 +4,10 @@
 
 An add-on for Codex CLI 0.174.0 on Arch Linux. When an agent needs a product decision, it opens a questionnaire in the same terminal. The add-on pauses the process tree for the current local run while you answer. Submitted answers persist across runs. The official Codex CLI manages history, tools, authentication, and permissions.
 
+![Codex interview flow from asking a question to pausing local processes, saving the answer in SQLite, and resuming work](assets/codex-interview-flow.png)
+
+The diagram uses Russian labels.
+
 ## Build and run
 
 You need Linux with pidfd support, Bash, GNU Make, Go 1.26 or later, and Python 3.11 or later with `curses` at `/usr/bin/python3`. The add-on was tested on Arch Linux with the official Codex CLI 0.174.0. [Codex release](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
