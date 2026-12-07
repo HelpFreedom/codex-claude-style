@@ -1,4 +1,4 @@
-# Terminal interviews for Codex CLI
+# Codex in the style of Claude Code
 
 [Русский](README.md)
 

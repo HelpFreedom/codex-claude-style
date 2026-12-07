@@ -1,4 +1,4 @@
-# Терминальные анкеты для Codex CLI
+# Codex в стиле Claude Code
 
 [English](README.en.md)
 
