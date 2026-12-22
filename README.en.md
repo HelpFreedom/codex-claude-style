@@ -2,6 +2,13 @@
 
 [Русский](README.md)
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Black Triangle" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Black Triangle" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Black Triangle" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video-en.svg" alt="VK Video · Black Triangle" width="132" height="36"></a>
+</p>
+
 An add-on for Codex CLI 0.174.0 on Arch Linux. When an agent needs a product decision, it opens a questionnaire in the same terminal. The add-on pauses the process tree for the current local run while you answer. Submitted answers persist across runs. The official Codex CLI manages history, tools, authentication, and permissions.
 
 ![Codex interview flow from asking a question to pausing local processes, saving the answer in SQLite, and resuming work](assets/codex-interview-flow.png)

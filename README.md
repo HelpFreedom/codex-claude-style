@@ -2,6 +2,13 @@
 
 [English](README.en.md)
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video.svg" alt="VK Видео · Чёрный Треугольник" width="132" height="36"></a>
+</p>
+
 Дополнение для Codex CLI 0.174.0 на Arch Linux. Когда агенту нужно уточнить продуктовое решение, в том же терминале открывается анкета. Пока ты отвечаешь, дополнение приостанавливает локальное дерево процессов текущего запуска. Отправленные ответы сохраняются между запусками. Официальный Codex CLI ведёт историю, выполняет инструменты и управляет входом и разрешениями.
 
 ![Цикл анкеты Codex от вопроса и паузы локальных процессов до сохранения ответа в SQLite и продолжения работы](assets/codex-interview-flow.png)
